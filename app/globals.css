@@ -536,10 +536,23 @@ body {
 .guide ul,
 .guide ol {
   margin: 0 0 14px;
-  padding-left: 20px;
+  padding-left: 22px;
   color: #3c4866;
   font-size: 15px;
   line-height: 1.8;
+}
+
+.guide ul {
+  list-style: disc;
+}
+
+.guide ol {
+  list-style: decimal;
+}
+
+.guide li::marker {
+  color: #b28a45;
+  font-weight: 700;
 }
 
 .guide li {
