@@ -4,7 +4,7 @@
 
 - **스택**: Next.js 16 (App Router) · React 19 · Tailwind CSS 4 · TypeScript
 - **배포**: Vercel (GitHub `lwy090705-byte/realestate-calc-kr` 연동)
-- **도메인**: https://realestate-calc-kr.vercel.app
+- **도메인**: https://jipcalc-kr.vercel.app
 
 ## 계산기
 
@@ -43,5 +43,5 @@ npm run build
 `scripts/verify.py`는 Playwright로 390×844·1280×800에서 탭 계산, 복사 버튼, 주요 페이지 응답, 콘솔 오류, 가로 넘침을 검사합니다.
 
 ```bash
-python3 scripts/verify.py https://realestate-calc-kr.vercel.app downloads/realestate-calc-2026-12-10 live
+python3 scripts/verify.py https://jipcalc-kr.vercel.app downloads/realestate-calc-2026-12-10 live
 ```

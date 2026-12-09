@@ -3,7 +3,7 @@ import "./globals.css";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://realestate-calc-kr.vercel.app";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://jipcalc-kr.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
