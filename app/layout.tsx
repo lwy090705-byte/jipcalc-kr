@@ -54,6 +54,9 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   verification: {
     google: "7gbJU31IalRjKoasCauCZ1PNrxkvIF5_j7C6FMV9jw4",
+    other: {
+      "naver-site-verification": "6904af877c6ac57ca74e8c75073bff900f01096e",
+    },
   },
   other: {
     "google-adsense-account": "ca-pub-3800755907918334",
