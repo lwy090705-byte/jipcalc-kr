@@ -80,7 +80,7 @@ const webAppJsonLd = {
   description:
     "임대수익률, 대출이자·DSR, 청약 가점을 계산하는 무료 부동산 계산기. 취득세·공실률·레버리지를 반영합니다.",
   offers: { "@type": "Offer", price: "0", priceCurrency: "KRW" },
-  publisher: { "@type": "Organization", name: "부동산 계산소", email: "lwy2016@naver.com" },
+  publisher: { "@type": "Organization", name: "부동산 계산소", email: "lwy090705@gmail.com" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

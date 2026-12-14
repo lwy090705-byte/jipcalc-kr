@@ -17,7 +17,7 @@
 ## 콘텐츠·SEO
 
 - 가이드: `/guide/rental-yield`, `/guide/loan`, `/guide/cheongyak`
-- 법적 페이지: `/privacy`, `/terms`, `/about` (문의 lwy2016@naver.com)
+- 법적 페이지: `/privacy`, `/terms`, `/about` (문의 lwy090705@gmail.com)
 - `ads.txt` (ca-pub-3800755907918334), `robots.txt`, `sitemap.xml`, OpenGraph 이미지, JSON-LD(WebApplication·FAQPage)
 
 ## 계산 가정

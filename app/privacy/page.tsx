@@ -86,7 +86,7 @@ export default function PrivacyPage() {
         <h2>6. 개인정보 보호 책임자</h2>
         <ul>
           <li>운영자: 부동산 계산소</li>
-          <li>이메일: lwy2016@naver.com</li>
+          <li>이메일: lwy090705@gmail.com</li>
         </ul>
 
         <h2>7. 방침의 변경</h2>

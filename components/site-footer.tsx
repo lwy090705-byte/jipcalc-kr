@@ -64,7 +64,7 @@ export default function SiteFooter() {
             확인하세요.
           </p>
           <p className="mt-2">
-            © {new Date().getFullYear()} 부동산 계산소 · 문의 lwy2016@naver.com · 본 사이트는 광고를 통해 운영됩니다.
+            © {new Date().getFullYear()} 부동산 계산소 · 문의 lwy090705@gmail.com · 본 사이트는 광고를 통해 운영됩니다.
           </p>
         </div>
       </div>

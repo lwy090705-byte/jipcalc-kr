@@ -88,7 +88,7 @@ export default function AboutPage() {
         </p>
         <ul>
           <li>
-            이메일: <a href="mailto:lwy2016@naver.com">lwy2016@naver.com</a>
+            이메일: <a href="mailto:lwy090705@gmail.com">lwy090705@gmail.com</a>
           </li>
           <li>운영: 부동산 계산소 (개인 운영)</li>
         </ul>
